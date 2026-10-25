@@ -138,7 +138,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "Hardware/Gerber/03/")
+			(outputdirectory "Hardware/Gerber/04/")
 		)
 	)
 	(net 0 "")
@@ -1639,6 +1639,17 @@
 			(uuid "532f355f-2c8c-4974-a08b-5d1cc0965eff")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/WS2812B/WS2812B.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
 	)
 	(footprint "77313-118-40LF:AMPHENOL_77313-118-40LF"
 		(layer "F.Cu")
@@ -2386,6 +2397,17 @@
 			(uuid "08bd4581-23e6-4ed5-b6c3-11aa358e1d87")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/77313-118-40LF/77313-118-40LF.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -3964,6 +3986,17 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/mPCIe_52Pin_1775862-2/1775862-2.step"
+			(offset
+				(xyz 0 4 2.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -4539,7 +4572,7 @@
 		(descr "USB 3.0 Type A, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2110100130_XKB-Connectivity-U231-091N-4BLRA00-S_C2880618.pdf")
 		(tags "USB A Type-A Receptacle SMD")
 		(property "Reference" "J9"
-			(at 6.85 -8.65 0)
+			(at 6.85 -8.94 0)
 			(layer "F.SilkS")
 			(uuid "cb220e84-910f-4c3f-9271-825498f2267a")
 			(effects
@@ -4968,15 +5001,15 @@
 			(uuid "3a221ac8-958d-4b11-b6b4-f0d0781423ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_A_Receptacle_XKB_U231-091N-4BLRA00-S.step"
+		(model "${KIPRJMOD}/Custom/USB A/u231-091n-4blra00-s.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -6.7 4)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -180)
 			)
 		)
 	)
@@ -13156,6 +13189,17 @@
 			(uuid "69075755-e0d9-4628-8a8a-c18a9a16dc64")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/SAMTEC-FTS-130-01-X-DV/FTS-130-01-L-DV.stp"
+			(offset
+				(xyz -3.8 -3.85 0.3)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -90)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -13586,10 +13630,10 @@
 		(at 115.769998 142.565001 -90)
 		(tags "TPS2051BDBVR ")
 		(property "Reference" "U9"
-			(at 0.144999 -2.500002 270)
+			(at -0.865001 -2.500002 270)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "0130c8c5-275b-4543-ba09-6819f64ed456")
+			(uuid "08d28f06-ce33-440f-a8ea-d302c241b817")
 			(effects
 				(font
 					(size 1 1)
@@ -13602,7 +13646,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f1e925f9-72d1-4e76-8d77-58666ecba228")
+			(uuid "011da0be-757e-472c-bf84-a5c4f965b8eb")
 			(effects
 				(font
 					(size 1 1)
@@ -13614,7 +13658,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cd1b4c9b-2b3e-462e-9819-4f49588a17dd")
+			(uuid "03fe84fe-3d81-4990-b72b-58a439c2194f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13626,7 +13670,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f429cc2f-b55e-44dd-bd85-57fea6a2c4d9")
+			(uuid "a95565bd-e257-459f-b394-f307969f331b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14521,6 +14565,17 @@
 			(uuid "d40cb003-6913-47a0-8ba7-465d60be60c1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TPS2051BDBVR/TPS2051BDBVR.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SOD-523"
 		(layer "F.Cu")
@@ -14817,7 +14872,7 @@
 		(at 61.180001 138.884999 90)
 		(tags "TPS2051BDBVR ")
 		(property "Reference" "U7"
-			(at 0 -2.430001 90)
+			(at 0 -3.180001 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "49c6ae00-9379-4229-b400-f906e8322e3a")
@@ -15740,6 +15795,17 @@
 			(uuid "5530e515-6efc-493d-881b-ca98aa398f4d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TPS2051BDBVR/TPS2051BDBVR.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
@@ -16643,6 +16709,17 @@
 			(uuid "c1937705-2985-4307-94ac-4a858d3af9d3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TCA9406DCUR/TCA9406DCUR.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -17180,6 +17257,17 @@
 			(uuid "1fb7d938-bdc7-4716-b80e-8c9a5e45d935")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TXB0102DCUR/TXB0102DCUR.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Diode_SMD:D_SMA_Handsoldering"
 		(layer "F.Cu")
@@ -17992,7 +18080,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C19"
-			(at 0 1.64 0)
+			(at 0.84 1.64 0)
 			(layer "F.SilkS")
 			(uuid "d1df9887-60d0-49ae-a49e-63c1c6a8d8bb")
 			(effects
@@ -19141,7 +19229,7 @@
 		(at 83.070002 138.144999 90)
 		(tags "TPS2051BDBVR ")
 		(property "Reference" "U8"
-			(at 0 0 90)
+			(at -3.350863 -1.877525 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "019503de-5999-45b1-b4ec-fabc9b3e2c33")
@@ -20064,6 +20152,17 @@
 			(uuid "d3276228-92c9-4603-86f9-eb68d157dd0d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TPS2051BDBVR/TPS2051BDBVR.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -21343,7 +21442,7 @@
 		(descr "USB 3.0 Type A, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2110100130_XKB-Connectivity-U231-091N-4BLRA00-S_C2880618.pdf")
 		(tags "USB A Type-A Receptacle SMD")
 		(property "Reference" "J14"
-			(at 6.18 -8.44 0)
+			(at 6.18 -9.06 0)
 			(layer "F.SilkS")
 			(uuid "60a380e5-e109-4773-94ea-2bbe0707d66a")
 			(effects
@@ -21765,15 +21864,15 @@
 			(uuid "cba63d59-b595-45c7-98d6-2967936ff248")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_A_Receptacle_XKB_U231-091N-4BLRA00-S.step"
+		(model "${KIPRJMOD}/Custom/USB A/u231-091n-4blra00-s.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -6.7 4)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -180)
 			)
 		)
 	)
@@ -21784,7 +21883,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C16"
-			(at 0 -1.68 0)
+			(at -0.586851 -1.68 0)
 			(layer "F.SilkS")
 			(uuid "b1dd4912-6dc8-4d9b-a4b8-5e0226839dbd")
 			(effects
@@ -21924,10 +22023,10 @@
 		(at 107.996 123.5125)
 		(tags "AP62300Z6-7 ")
 		(property "Reference" "U10"
-			(at 0 0 0)
+			(at -3.596 2.4875 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "d706e480-2a72-4650-8d4b-1192d0607b9b")
+			(uuid "6f16b0b5-defb-461a-915e-0dcadfe963d2")
 			(effects
 				(font
 					(size 1 1)
@@ -21939,7 +22038,7 @@
 			(at 0.2735 1.899999 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "b3b86ab9-a6de-43a1-872f-03ddbdae610b")
+			(uuid "70fc5b71-d21a-4fe0-b689-e0edf384fe98")
 			(effects
 				(font
 					(size 1 1)
@@ -21951,7 +22050,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "750117a2-a1ce-4fe0-836b-0ba21dea5d5c")
+			(uuid "942928ea-86f9-4faf-b2cc-595ce2f5d084")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21963,7 +22062,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6386c54-ce25-4ce4-b97e-08d2cffec145")
+			(uuid "92d79c7b-0d69-45f6-ae1b-d448638b3568")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22256,6 +22355,17 @@
 			(uuid "68810108-c2c8-467d-aee6-d2baece3946d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/AP62300Z6-7/SOT563-Z6_1_DIO.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -22403,7 +22513,7 @@
 		(uuid "94977db1-194d-49dd-b31d-4a4ce9af22c9")
 		(at 92.85 138.9925 90)
 		(property "Reference" "D6"
-			(at 0.0575 -1.9064 90)
+			(at 0.0575 2.15 90)
 			(layer "F.SilkS")
 			(uuid "b7bddc5a-1977-4386-a443-5e943b14c9cd")
 			(effects
@@ -22966,6 +23076,17 @@
 			(uuid "15198362-82f1-4a5f-9ecb-6034b72c14a5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TPD4E02B04DQAR/TPD4E02B04DQAR.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -23396,6 +23517,17 @@
 			(uuid "f5c80feb-1e2d-4c86-a9a5-1061d07c3814")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/LM1117S-1.2/LM1117S-1.2.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -23835,7 +23967,7 @@
 		(descr "USB 3.0 Type A, right-angle, SMT, https://datasheet.lcsc.com/lcsc/2110100130_XKB-Connectivity-U231-091N-4BLRA00-S_C2880618.pdf")
 		(tags "USB A Type-A Receptacle SMD")
 		(property "Reference" "J15"
-			(at 6.38 -8.45 0)
+			(at 6.38 -9 0)
 			(layer "F.SilkS")
 			(uuid "5e7d0225-7462-41d2-a2b6-a8dd100ae19d")
 			(effects
@@ -24264,15 +24396,15 @@
 			(uuid "3b6184e7-35b6-465f-813e-950c97ec32b6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_A_Receptacle_XKB_U231-091N-4BLRA00-S.step"
+		(model "${KIPRJMOD}/Custom/USB A/u231-091n-4blra00-s.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -6.7 4)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -180)
 			)
 		)
 	)
@@ -24535,7 +24667,7 @@
 			(uuid "deaf8602-acd1-4a57-b5d4-a0caf5c90d17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KICAD9_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1812_110_24DR.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24543,7 +24675,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -25156,6 +25288,17 @@
 			(uuid "f2519e6c-ea48-46ed-aa29-dcf0ea18aacc")
 		)
 		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 		(locked yes)
@@ -25994,7 +26137,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R14"
-			(at -0.2975 -1.69 0)
+			(at -3.3825 -0.0125 0)
 			(layer "F.SilkS")
 			(uuid "daed510f-1c7b-4b38-8d40-6f7df2ad6417")
 			(effects
@@ -26416,7 +26559,7 @@
 		(uuid "bb820917-4b9f-4bdd-aecd-9a4335a8be60")
 		(at 82.234254 116.695)
 		(property "Reference" "U2"
-			(at -0.856825 -5.002725 0)
+			(at -5.734254 -3.795 0)
 			(layer "F.SilkS")
 			(uuid "be37c5c0-3b13-42d2-ace5-f9f175fcdef1")
 			(effects
@@ -27431,6 +27574,17 @@
 			(uuid "0c6ad432-867b-4b9b-bb81-5a2ed918489b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/USB5744_2G/USB5744_2G.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -29238,6 +29392,17 @@
 			(uuid "de939e7f-0c93-4209-9254-4b99a164cd7c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/TPD4E02B04DQAR/TPD4E02B04DQAR.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -29832,6 +29997,17 @@
 			(uuid "c5217f5b-1afd-4151-84c0-d382b5a30739")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/WS2812B/WS2812B.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -30224,7 +30400,7 @@
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.15)
+					(thickness 0.125)
 				)
 			)
 		)
@@ -38376,6 +38552,17 @@
 			(uuid "c2490f57-0024-46ca-8f3b-a9a0ba0c2618")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/SAMTEC-FTS-130-01-X-DV/FTS-130-01-L-DV.stp"
+			(offset
+				(xyz -4 -4 0.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -180 -90)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -40089,6 +40276,17 @@
 			(uuid "35459e70-7f08-4e1e-8de1-9055d5a8f446")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/Molex_22Pin_5051102291/5051102291.stp"
+			(offset
+				(xyz 0 1 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 90)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -41987,6 +42185,17 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/mPCIe_52Pin_1775862-2/1775862-2.step"
+			(offset
+				(xyz 0 4.5 3)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -180)
+			)
+		)
 	)
 	(footprint "Molex_22Pin_5051102291:CON_5051102291_MOL"
 		(locked yes)
@@ -42587,6 +42796,17 @@
 			(uuid "1efbfc6d-d1a6-487b-b94a-ab26cb720b87")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Custom/Molex_22Pin_5051102291/5051102291.stp"
+			(offset
+				(xyz 0 1.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(gr_arc
 		(start 28.6 60.73)
