@@ -1,0 +1,7 @@
+### Footprint positions - created on 2026-11-18T19:58:42+0530 ###
+### Printed by KiCad version 9.0.8
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val         Package                  PosX       PosY       Rot  Side
+J4        5051102291  CON_5051102291_MOL    35.6600   -73.9900   90.0000  bottom
+## End
